@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emraudia | Restaurant Authentique</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white bg-opacity-90 shadow-sm z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-24 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="h-title text-3xl font-bold text-amber-800">Emraudia</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="#accueil" class="text-gray-700 hover:text-amber-600 px-3 py-2 font-medium">Accueil</a>
+                        <a href="#menu" class="text-gray-700 hover:text-amber-600 px-3 py-2 font-medium">Menu</a>
+                        <a href="#galerie" class="text-gray-700 hover:text-amber-600 px-3 py-2 font-medium">Galerie</a>
+                        <a href="#a-propos" class="text-gray-700 hover:text-amber-600 px-3 py-2 font-medium">À
+                            propos</a>
+                        <a href="#contact" class="text-gray-700 hover:text-amber-600 px-3 py-2 font-medium">Contact</a>
+                        <a href="#reservation"
+                            class="bg-amber-600 hover:bg-amber-700 text-white px-6 py-2 rounded-full font-medium transition duration-300">Réserver</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-amber-600 focus:outline-none">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#accueil" class="block px-3 py-2 text-gray-700 hover:text-amber-600 font-medium">Accueil</a>
+                <a href="#menu" class="block px-3 py-2 text-gray-700 hover:text-amber-600 font-medium">Menu</a>
+                <a href="#galerie" class="block px-3 py-2 text-gray-700 hover:text-amber-600 font-medium">Galerie</a>
+                <a href="#a-propos" class="block px-3 py-2 text-gray-700 hover:text-amber-600 font-medium">À propos</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:text-amber-600 font-medium">Contact</a>
+                <a href="#reservation" class="block px-3 py-2 bg-amber-600 text-white rounded font-medium">Réserver</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero flex items-center justify-center text-center text-white relative">
+        <div class="px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+            <h1 class="h-title text-5xl md:text-7xl font-bold mb-6">Emraudia</h1>
+            <p class="text-xl md:text-2xl mb-10 font-light">Savourez l'authenticité de la cuisine française au cœur de
+                Paris</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#reservation"
+                    class="bg-amber-600 hover:bg-amber-700 text-white px-8 py-3 rounded-full font-medium transition duration-300">Réserver
+                    une table</a>
+                <a href="#menu"
+                    class="border-2 border-white hover:bg-white hover:bg-opacity-20 text-white px-8 py-3 rounded-full font-medium transition duration-300">Voir
+                    le menu</a>
+            </div>
+        </div>
+        <a href="#menu" class="absolute bottom-10 left-1/2 transform -translate-x-1/2 floating-btn">
+            <i class="fas fa-chevron-down text-white text-2xl animate-bounce"></i>
+        </a>
+    </section>
+
+    <!-- Specialités -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="h-title text-4xl font-bold text-gray-800 mb-4">Nos Spécialités</h2>
+                <div class="w-20 h-1 bg-amber-600 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="text-center px-6">
+                    <div class="bg-gray-100 rounded-full w-32 h-32 flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-wine-glass-alt text-5xl text-amber-600"></i>
+                    </div>
+                    <h3 class="h-title text-2xl font-bold text-gray-800 mb-3">Vins Français</h3>
+                    <p class="text-gray-600">Une sélection exceptionnelle des meilleurs vins de France, soigneusement
+                        choisis pour accompagner vos plats.</p>
+                </div>
+
+                <div class="text-center px-6">
+                    <div class="bg-gray-100 rounded-full w-32 h-32 flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-bread-slice text-5xl text-amber-600"></i>
+                    </div>
+                    <h3 class="h-title text-2xl font-bold text-gray-800 mb-3">Pâtisseries Maison</h3>
+                    <p class="text-gray-600">Nos desserts sont préparés quotidiennement par notre chef pâtissier avec
+                        des ingrédients frais et locaux.</p>
+                </div>
+
+                <div class="text-center px-6">
+                    <div class="bg-gray-100 rounded-full w-32 h-32 flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-utensils text-5xl text-amber-600"></i>
+                    </div>
+                    <h3 class="h-title text-2xl font-bold text-gray-800 mb-3">Cuisine Traditionnelle</h3>
+                    <p class="text-gray-600">Des recettes authentiques transmises de génération en génération, préparées
+                        avec passion et savoir-faire.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="h-title text-4xl font-bold text-gray-800 mb-4">Notre Menu</h2>
+                <div class="w-20 h-1 bg-amber-600 mx-auto"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">Découvrez notre sélection de plats préparés avec des
+                    ingrédients frais et de saison.</p>
+            </div>
+
+            <div class="flex flex-wrap justify-center mb-10">
+                <button class="menu-tab px-6 py-2 mx-2 rounded-full font-medium bg-amber-600 text-white"
+                    data-category="entrees">Entrées</button>
+                <button
+                    class="menu-tab px-6 py-2 mx-2 rounded-full font-medium bg-gray-200 hover:bg-amber-600 hover:text-white transition"
+                    data-category="plats">Plats Principaux</button>
+                <button
+                    class="menu-tab px-6 py-2 mx-2 rounded-full font-medium bg-gray-200 hover:bg-amber-600 hover:text-white transition"
+                    data-category="desserts">Desserts</button>
+                <button
+                    class="menu-tab px-6 py-2 mx-2 rounded-full font-medium bg-gray-200 hover:bg-amber-600 hover:text-white transition"
+                    data-category="vins">Vins</button>
+            </div>
+
+            <div id="menu-content" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Entrées -->
+                <div class="menu-category" id="entrees">
+                    <div class="menu-item bg-white rounded-lg shadow-md overflow-hidden relative">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <h3 class="h-title text-xl font-bold text-gray-800">Soupe à l'oignon</h3>
+                                <span class="text-amber-600 font-bold">12€</span>
+                            </div>
+                            <p class="text-gray-600 mt-2">Soupe traditionnelle française aux oignons caramélisés,
+                                gratinée au fromage.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item bg-white rounded-lg shadow-md overflow-hidden relative mt-6">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <h3 class="h-title text-xl font-bold text-gray-800">Terrine de campagne</h3>
+                                <span class="text-amber-600 font-bold">14€</span>
+                            </div>
+                            <p class="text-gray-600 mt-2">Terrine maison de canard et porc, accompagnée de cornichons et
+                                toast.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item bg-white rounded-lg shadow-md overflow-hidden relative mt-6">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <h3 class="h-title text-xl font-bold text-gray-800">Escargots de Bourgogne</h3>
+                                <span class="text-amber-600 font-bold">18€</span>
+                            </div>
+                            <p class="text-gray-600 mt-2">Escargots préparés à la bourguignonne, persil et beurre d'ail.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plats Principaux (hidden by default) -->
+                <div class="menu-category hidden" id="plats">
+                    <div class="menu-item bg-white rounded-lg shadow-md overflow-hidden relative">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <h3 class="h-title text-xl font-bold text-gray-800">Bœuf Bourguignon</h3>
+                                <span class="text-amber-600 font-bold">26€</span>
+                            </div>
+                            <p class="text-gray-600 mt-2">Bœuf mijoté dans un vin rouge de Bourgogne avec champignons et
+                                petits oignons.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item bg-white rounded-lg shadow-md overflow-hidden relative mt-6">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <h3 class="h-title text-xl font-bold text-gray-800">Confit de canard</h3>
+                                <span class="text-amber-600 font-bold">28€</span>
+                            </div>
+                            <p class="text-gray-600 mt-2">Cuisse de canard confite, pommes de terre sarladaises.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item bg-white rounded-lg shadow-md overflow-hidden relative mt-6">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <h3 class="h-title text-xl font-bold text-gray-800">Bouillabaisse</h3>
+                                <span class="text-amber-600 font-bold">32€</span>
+                            </div>
+                            <p class="text-gray-600 mt-2">Soupe de poissons méditerranéenne traditionnelle, accompagnée
+                                de rouille et croûtons.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts (hidden by default) -->
+                <div class="menu-category hidden" id="desserts">
+                    <div class="menu-item bg-white rounded-lg shadow-md overflow-hidden relative">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <h3 class="h-title text-xl font-bold text-gray-800">Crème brûlée</h3>
+                                <span class="text-amber-600 font-bold">9€</span>
+                            </div>
+                            <p class="text-gray-600 mt-2">Crème vanille à la texture onctueuse, recouverte d'une fine
+                                couche de caramel croustillant.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item bg-white rounded-lg shadow-md overflow-hidden relative mt-6">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <h3 class="h-title text-xl font-bold text-gray-800">Tarte Tatin</h3>
+                                <span class="text-amber-600 font-bold">10€</span>
+                            </div>
+                            <p class="text-gray-600 mt-2">Tarte renversée aux pommes caramélisées, servie tiède avec une
+                                boule de glace vanille.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item bg-white rounded-lg shadow-md overflow-hidden relative mt-6">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <h3 class="h-title text-xl font-bold text-gray-800">Mousse au chocolat</h3>
+                                <span class="text-amber-600 font-bold">8€</span>
+                            </div>
+                            <p class="text-gray-600 mt-2">Mousse légère au chocolat noir 70%, préparée à l'ancienne.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vins (hidden by default) -->
+                <div class="menu-category hidden" id="vins">
+                    <div class="menu-item bg-white rounded-lg shadow-md overflow-hidden relative">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <h3 class="h-title text-xl font-bold text-gray-800">Château Margaux 2015</h3>
+                                <span class="text-amber-600 font-bold">120€</span>
+                            </div>
+                            <p class="text-gray-600 mt-2">Grand cru classé de Bordeaux, puissant et élégant.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item bg-white rounded-lg shadow-md overflow-hidden relative mt-6">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <h3 class="h-title text-xl font-bold text-gray-800">Domaine de la Romanée-Conti 2012
+                                </h3>
+                                <span class="text-amber-600 font-bold">280€</span>
+                            </div>
+                            <p class="text-gray-600 mt-2">L'un des vins les plus prestigieux de Bourgogne.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item bg-white rounded-lg shadow-md overflow-hidden relative mt-6">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start">
+                                <h3 class="h-title text-xl font-bold text-gray-800">Champagne Dom Pérignon 2010</h3>
+                                <span class="text-amber-600 font-bold">190€</span>
+                            </div>
+                            <p class="text-gray-600 mt-2">Champagne de prestige, équilibré et complexe.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#"
+                    class="inline-block border-2 border-amber-600 text-amber-600 hover:bg-amber-600 hover:text-white px-8 py-3 rounded-full font-medium transition duration-300">Voir
+                    le menu complet</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galerie" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="h-title text-4xl font-bold text-gray-800 mb-4">Notre Galerie</h2>
+                <div class="w-20 h-1 bg-amber-600 mx-auto"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">Un aperçu de notre ambiance et de nos plats.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80"
+                        alt="Restaurant interior" class="w-full h-64 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80"
+                        alt="French cuisine" class="w-full h-64 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1371&q=80"
+                        alt="Wine selection" class="w-full h-64 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80"
+                        alt="Dining experience" class="w-full h-64 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1381&q=80"
+                        alt="French dessert" class="w-full h-64 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1510626176961-4b1d3de9c5e6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        alt="Chef preparing food" class="w-full h-64 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="a-propos" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-10">
+                    <img src="https://images.unsplash.com/photo-1555244162-803834f70033?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        alt="Our chef" class="rounded-lg shadow-xl w-full">
+                </div>
+                <div class="lg:w-1/2">
+                    <h2 class="h-title text-4xl font-bold text-gray-800 mb-6">Notre Histoire</h2>
+                    <div class="w-20 h-1 bg-amber-600 mb-6"></div>
+                    <p class="text-gray-600 mb-6">Fondé en 1985 par le chef étoilé Jacques Laurent, Le Petit Bistro est
+                        rapidement devenu une institution de la gastronomie française à Paris. Notre philosophie repose
+                        sur trois piliers : authenticité, qualité et passion.</p>
+                    <p class="text-gray-600 mb-8">Aujourd'hui dirigé par sa fille, Marie Laurent, le restaurant perpétue
+                        la tradition familiale tout en innovant pour satisfaire les palais les plus exigeants. Nos
+                        produits sont soigneusement sélectionnés auprès de producteurs locaux et nos plats sont préparés
+                        selon des méthodes traditionnelles.</p>
+                    <div class="flex items-center">
+                        <div
+                            class="bg-amber-600 text-white rounded-full w-16 h-16 flex items-center justify-center mr-4">
+                            <i class="fas fa-award text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="h-title text-xl font-bold text-gray-800">Meilleur Restaurant Français 2022</h3>
+                            <p class="text-gray-600">Prix décerné par le Guide Michelin</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="h-title text-4xl font-bold text-gray-800 mb-4">Témoignages</h2>
+                <div class="w-20 h-1 bg-amber-600 mx-auto"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">Ce que nos clients disent de nous</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="testimonial-card bg-gray-50 rounded-lg p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="text-amber-500 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Le Boeuf Bourguignon était absolument divin. Le service était
+                        impeccable et l'ambiance très chaleureuse. Nous reviendrons certainement !"</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Client"
+                            class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="h-title font-bold text-gray-800">Sophie Martin</h4>
+                            <p class="text-gray-500 text-sm">Paris, France</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card bg-gray-50 rounded-lg p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="text-amber-500 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Une expérience gastronomique exceptionnelle. La sélection de vins est
+                        impressionnante et les desserts sont à tomber. Merci pour ce moment magique."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client"
+                            class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="h-title font-bold text-gray-800">Thomas Dubois</h4>
+                            <p class="text-gray-500 text-sm">Lyon, France</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card bg-gray-50 rounded-lg p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="text-amber-500 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Nous avons célébré notre anniversaire de mariage au Petit Bistro.
+                        Tout était parfait : la nourriture, le service, l'ambiance. Un souvenir inoubliable."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Client"
+                            class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="h-title font-bold text-gray-800">Élodie et Pierre</h4>
+                            <p class="text-gray-500 text-sm">Marseille, France</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="py-20 bg-amber-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-10">
+                    <h2 class="h-title text-4xl font-bold mb-6">Réservez votre table</h2>
+                    <div class="w-20 h-1 bg-white mb-6"></div>
+                    <p class="mb-6">Nous nous réjouissons de vous accueillir au Petit Bistro. Réservez dès maintenant
+                        pour garantir votre place dans notre établissement.</p>
+                    <p class="mb-8">Pour les groupes de plus de 8 personnes ou les demandes spéciales, veuillez nous
+                        contacter directement par téléphone.</p>
+                    <div class="flex items-center">
+                        <div
+                            class="bg-white text-amber-600 rounded-full w-12 h-12 flex items-center justify-center mr-4">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3 class="h-title text-xl font-bold">+33 1 23 45 67 89</h3>
+                            <p>Ouvert du mardi au dimanche</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 bg-white rounded-lg shadow-xl p-8">
+                    <form id="reservation-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-gray-700 font-medium mb-2">Nom complet</label>
+                                <input type="text" id="name"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-600 focus:border-transparent"
+                                    required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+                                <input type="email" id="email"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-600 focus:border-transparent"
+                                    required>
+                            </div>
+                            <div>
+                                <label for="date" class="block text-gray-700 font-medium mb-2">Date</label>
+                                <input type="date" id="date"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-600 focus:border-transparent"
+                                    required>
+                            </div>
+                            <div>
+                                <label for="time" class="block text-gray-700 font-medium mb-2">Heure</label>
+                                <input type="time" id="time"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-600 focus:border-transparent"
+                                    required>
+                            </div>
+                            <div>
+                                <label for="guests" class="block text-gray-700 font-medium mb-2">Nombre de
+                                    personnes</label>
+                                <select id="guests"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-600 focus:border-transparent">
+                                    <option value="1">1 personne</option>
+                                    <option value="2">2 personnes</option>
+                                    <option value="3">3 personnes</option>
+                                    <option value="4">4 personnes</option>
+                                    <option value="5">5 personnes</option>
+                                    <option value="6">6 personnes</option>
+                                    <option value="7">7 personnes</option>
+                                    <option value="8">8 personnes</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="occasion" class="block text-gray-700 font-medium mb-2">Occasion
+                                    spéciale</label>
+                                <select id="occasion"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-600 focus:border-transparent">
+                                    <option value="none">Aucune</option>
+                                    <option value="anniversary">Anniversaire</option>
+                                    <option value="engagement">Fiançailles</option>
+                                    <option value="wedding">Mariage</option>
+                                    <option value="business">Dîner d'affaires</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Demandes spéciales</label>
+                            <textarea id="message" rows="3"
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-600 focus:border-transparent"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full bg-amber-600 hover:bg-amber-700 text-white px-6 py-3 rounded-lg font-medium transition duration-300">Confirmer
+                            la réservation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="h-title text-4xl font-bold text-gray-800 mb-4">Nous Contacter</h2>
+                <div class="w-20 h-1 bg-amber-600 mx-auto"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-4">Nous sommes à votre disposition pour toute question ou
+                    demande d'information.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+                <div class="text-center">
+                    <div class="bg-gray-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-map-marker-alt text-3xl text-amber-600"></i>
+                    </div>
+                    <h3 class="h-title text-xl font-bold text-gray-800 mb-3">Adresse</h3>
+                    <p class="text-gray-600">15 Rue de Rivoli<br>75004 Paris, France</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-gray-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-phone-alt text-3xl text-amber-600"></i>
+                    </div>
+                    <h3 class="h-title text-xl font-bold text-gray-800 mb-3">Téléphone</h3>
+                    <p class="text-gray-600">+33 1 23 45 67 89<br>+33 6 12 34 56 78</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-gray-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-envelope text-3xl text-amber-600"></i>
+                    </div>
+                    <h3 class="h-title text-xl font-bold text-gray-800 mb-3">Email</h3>
+                    <p class="text-gray-600">contact@lepetitbistro.fr<br>reservations@lepetitbistro.fr</p>
+                </div>
+            </div>
+
+            <div class="mt-16">
+                <div class="bg-gray-50 rounded-lg shadow-md p-8">
+                    <h3 class="h-title text-2xl font-bold text-gray-800 mb-6">Envoyez-nous un message</h3>
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="contact-name" class="block text-gray-700 font-medium mb-2">Nom
+                                    complet</label>
+                                <input type="text" id="contact-name"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-600 focus:border-transparent"
+                                    required>
+                            </div>
+                            <div>
+                                <label for="contact-email" class="block text-gray-700 font-medium mb-2">Email</label>
+                                <input type="email" id="contact-email"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-600 focus:border-transparent"
+                                    required>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="contact-subject" class="block text-gray-700 font-medium mb-2">Sujet</label>
+                            <input type="text" id="contact-subject"
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-600 focus:border-transparent"
+                                required>
+                        </div>
+                        <div>
+                            <label for="contact-message" class="block text-gray-700 font-medium mb-2">Message</label>
+                            <textarea id="contact-message" rows="5"
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-600 focus:border-transparent"
+                                required></textarea>
+                        </div>
+                        <button type="submit"
+                            class="bg-amber-600 hover:bg-amber-700 text-white px-6 py-3 rounded-lg font-medium transition duration-300">Envoyer
+                            le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map -->
+    <div class="h-96 w-full">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937595!2d2.292292615674389!3d48.85837007928746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1628687458824!5m2!1sfr!2sfr"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+                <div>
+                    <h3 class="h-title text-xl font-bold mb-6">Le Petit Bistro</h3>
+                    <p class="text-gray-400">Restaurant français authentique au cœur de Paris, offrant une expérience
+                        gastronomique exceptionnelle depuis 1985.</p>
+                </div>
+                <div>
+                    <h4 class="h-title text-lg font-bold mb-6">Liens rapides</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#accueil" class="text-gray-400 hover:text-amber-500 transition">Accueil</a></li>
+                        <li><a href="#menu" class="text-gray-400 hover:text-amber-500 transition">Menu</a></li>
+                        <li><a href="#galerie" class="text-gray-400 hover:text-amber-500 transition">Galerie</a></li>
+                        <li><a href="#a-propos" class="text-gray-400 hover:text-amber-500 transition">À propos</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-amber-500 transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="h-title text-lg font-bold mb-6">Heures d'ouverture</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex justify-between"><span>Mardi - Jeudi</span> <span>12h - 22h</span></li>
+                        <li class="flex justify-between"><span>Vendredi - Samedi</span> <span>12h - 23h</span></li>
+                        <li class="flex justify-between"><span>Dimanche</span> <span>12h - 21h</span></li>
+                        <li class="flex justify-between"><span>Lundi</span> <span>Fermé</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="h-title text-lg font-bold mb-6">Suivez-nous</h4>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="bg-gray-800 hover:bg-amber-600 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#"
+                            class="bg-gray-800 hover:bg-amber-600 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#"
+                            class="bg-gray-800 hover:bg-amber-600 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#"
+                            class="bg-gray-800 hover:bg-amber-600 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-tripadvisor"></i>
+                        </a>
+                    </div>
+                    <div class="mt-6">
+                        <h5 class="font-medium mb-2">Newsletter</h5>
+                        <div class="flex">
+                            <input type="email" placeholder="Votre email"
+                                class="px-4 py-2 bg-gray-800 text-white rounded-l-lg focus:outline-none focus:ring-2 focus:ring-amber-600 w-full">
+                            <button class="bg-amber-600 hover:bg-amber-700 px-4 py-2 rounded-r-lg">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Le Petit Bistro. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function () {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Menu tabs
+        const menuTabs = document.querySelectorAll('.menu-tab');
+        const menuCategories = document.querySelectorAll('.menu-category');
+
+        menuTabs.forEach(tab => {
+            tab.addEventListener('click', function () {
+                // Remove active class from all tabs
+                menuTabs.forEach(t => t.classList.remove('bg-amber-600', 'text-white'));
+                menuTabs.forEach(t => t.classList.add('bg-gray-200', 'hover:bg-amber-600', 'hover:text-white'));
+
+                // Add active class to clicked tab
+                this.classList.remove('bg-gray-200', 'hover:bg-amber-600', 'hover:text-white');
+                this.classList.add('bg-amber-600', 'text-white');
+
+                // Hide all menu categories
+                menuCategories.forEach(cat => cat.classList.add('hidden'));
+
+                // Show selected category
+                const categoryId = this.getAttribute('data-category');
+                document.getElementById(categoryId).classList.remove('hidden');
+            });
+        });
+
+        // Form submission
+        document.getElementById('reservation-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('Merci pour votre réservation ! Nous vous contacterons pour confirmation.');
+            this.reset();
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function () {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('shadow-lg');
+                nav.classList.remove('bg-opacity-90');
+                nav.classList.add('bg-opacity-95');
+            } else {
+                nav.classList.remove('shadow-lg');
+                nav.classList.add('bg-opacity-90');
+                nav.classList.remove('bg-opacity-95');
+            }
+        });
+    </script>
+</body>
+
+</html>
